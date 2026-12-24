@@ -1,0 +1,22 @@
+BIOL 114 Exam Practice
+Version 1.1(Stable)
+20 December, 2026
+
+## [1.1] - Engage with Biology (new formalized name)
+
+### Added
+- Modular, topic-specific JavaScript question banks for easier maintenance and expansion.
+- Question-bank validation diagnostics to help identify malformed entries.
+
+### Changed
+- Rebranded the application as **Engage with Biology**.
+- Reorganized the BIOL 114 question bank into separate category files.
+- Removed student-facing difficulty labels in response to student feedback, supporting a less stressful retrieval-practice experience.
+- Improved the maintainability and scalability of the question-bank architecture.
+
+### Fixed
+- Corrected malformed question-bank entries and JavaScript syntax issues encountered during restructuring.
+- Resolved an undefined question entry that caused quiz initialization errors.
+
+### Notes
+- Existing quiz functionality and anonymous response analytics have been retained.ional concepts and higher-order biological reasoning.
